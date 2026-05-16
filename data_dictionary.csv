@@ -1,0 +1,17 @@
+Column_Name,Data_Type,Description
+ship_mode,str,Shipping method used
+segment,str,Customer segment
+country,str,Country name
+city,str,City name
+state,str,State name
+postal_code,str,Postal code
+region,str,Region name
+category,str,Product category
+sub_category,str,Product sub-category
+sales,float64,Sales amount
+quantity,int64,Quantity sold
+discount,float64,Discount applied
+profit,float64,Profit earned
+profit_margin,float64,Profit margin ratio
+discount_level,str,Discount category level
+loss,str,Loss or profit indicator
